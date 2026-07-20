@@ -1,0 +1,6 @@
+Metric,Baseline,Improved,Difference
+Positive Dice,0.4814,0.6104,0.129
+Positive IoU,0.4005,0.5025,0.1021
+Positive Missed Rate,0.3272,0.1336,-0.1935
+Negative False Positive Rate,0.0614,0.2334,0.172
+Patient-level Dice,0.5198,0.6096,0.0898
